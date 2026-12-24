@@ -10,6 +10,12 @@ The original project notes list a [hosted showcase](https://local-slm-ollama-lab
 
 This snapshot does not contain the app source or local setup files. Use the canonical repository to run and maintain the project.
 
+## Live preview
+
+![Live screenshot of Local SLM Ollama Lab — Showcase Snapshot](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://local-slm-ollama-lab.vercel.app/)
+
 ## Architecture
 
 
