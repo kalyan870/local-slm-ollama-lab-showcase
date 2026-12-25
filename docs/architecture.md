@@ -1,6 +1,6 @@
-# local-slm-ollama-lab- — architecture and repository status
+# Local SLM Ollama Lab — Showcase Snapshot — architecture and repository status
 
-**Repository:** [https://github.com/kalyan870/local-slm-ollama-lab-](https://github.com/kalyan870/local-slm-ollama-lab-)
+**Repository:** [https://github.com/kalyan870/local-slm-ollama-lab-showcase](https://github.com/kalyan870/local-slm-ollama-lab-showcase)
 
 **Live link:** https://local-slm-ollama-lab.vercel.app/
 

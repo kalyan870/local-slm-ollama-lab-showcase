@@ -1,6 +1,6 @@
 # Local SLM Ollama Lab — Showcase Snapshot
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Flocal-slm-ollama-lab-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/local-slm-ollama-lab-showcase) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/local-slm-ollama-lab-showcase) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://local-slm-ollama-lab.vercel.app/)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Flocal-slm-ollama-lab-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/local-slm-ollama-lab-showcase) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://local-slm-ollama-lab.vercel.app/)
 
 This repository is a presentation snapshot with a workflow image. The runnable browser dashboard is maintained in the [canonical Local SLM Ollama Lab repository](https://github.com/kalyan870/local-slm-ollama-lab), which includes its HTML, CSS, JavaScript, and Ollama API client.
 
