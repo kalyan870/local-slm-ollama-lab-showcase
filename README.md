@@ -19,6 +19,6 @@ This snapshot does not contain the app source or local setup files. Use the cano
 ## Architecture
 
 
-![local-slm-ollama-lab- architecture map](docs/images/local-slm-ollama-lab-architecture.png)
+![Local SLM Ollama Lab architecture map](docs/images/local-slm-ollama-lab-architecture.png)
 
 [Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/local-slm-ollama-lab-architecture.svg)
